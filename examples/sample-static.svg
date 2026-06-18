@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 5 5" shape-rendering="crispEdges">
+  <title>Static avatar</title>
+  <desc>Static 5x5 left-right symmetric avatar. Matrix: 10101 01010 01010 01110 01010</desc>
+  <rect x="0" y="0" width="1" height="1" fill="#4f8cff"/>
+  <rect x="2" y="0" width="1" height="1" fill="#4f8cff"/>
+  <rect x="4" y="0" width="1" height="1" fill="#4f8cff"/>
+  <rect x="1" y="1" width="1" height="1" fill="#4f8cff"/>
+  <rect x="3" y="1" width="1" height="1" fill="#4f8cff"/>
+  <rect x="1" y="2" width="1" height="1" fill="#4f8cff"/>
+  <rect x="3" y="2" width="1" height="1" fill="#4f8cff"/>
+  <rect x="1" y="3" width="1" height="1" fill="#4f8cff"/>
+  <rect x="2" y="3" width="1" height="1" fill="#4f8cff"/>
+  <rect x="3" y="3" width="1" height="1" fill="#4f8cff"/>
+  <rect x="1" y="4" width="1" height="1" fill="#4f8cff"/>
+  <rect x="3" y="4" width="1" height="1" fill="#4f8cff"/>
+</svg>
